@@ -9,11 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "cloudinary": "^2.2.0",
+    "cloudinary": "^2.7.0",
     "dotenv": "^16.4.5",
     "mongodb": "^6.7.0",
     "mongoose": "^8.4.1",
-    "next": "14.2.3",
+    "next": "^14.2.31",
     "next-auth": "^4.24.7",
     "photoswipe": "^5.4.4",
     "react": "^18",

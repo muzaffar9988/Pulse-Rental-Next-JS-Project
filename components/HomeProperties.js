@@ -4,7 +4,9 @@ import { fetchProperties } from "@/utils/requests";
 
 const HomeProperties = async () => {
   let data = await fetchProperties();
-  const recentProperties = data.properties
+  console.log("Properties:", data.properties); 
+  // const recentProperties = data.properties
+  const recentProperties = (data?.properties || [])
     .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
     .slice(0, 3);
   return (
